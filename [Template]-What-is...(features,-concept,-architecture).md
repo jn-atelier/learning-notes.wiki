@@ -17,3 +17,5 @@ Product X provides:
 [In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.]
 
 You can use it to ...
+
+Instructor example: [Using the Calculator App](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Structured-Writing---Exercise)
