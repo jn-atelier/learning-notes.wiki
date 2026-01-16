@@ -14,4 +14,5 @@ _[In this section provide information on the expected result, once the user perf
 
 ### Example
 _[In this section example on performing the steps to achieve the expected result.]_
+
 Instructor's example [Using the Calculator App](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Structured-Writing---Exercise)
